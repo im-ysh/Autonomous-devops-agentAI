@@ -4,7 +4,7 @@ from app import main
 
 def test():
     result = main.agent_status()
-    assert result == "Devops agent is running"
+    assert result == "Devops agent is SWIFTED"
 
 
 print(test())
